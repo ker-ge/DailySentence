@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-11-28已更新 
+2026-11-29已更新 
 ```
 * 金山词霸
-  > There is beauty in letting go.
-  > 在放下之中亦有美感。
+  > The quiet of late autumn heals loud days.
+  > 深秋的安静，能治愈喧闹的日子。
 
 * 扇贝单词
-  > There are no easy answers; there's only living through the questions.
-  > 生活没有容易的答案，只有去克服重重问题。
+  > It is often easier to ask for forgiveness than to ask for permission.
+  > 寻求谅解常常比寻求许可更简单。
 
 * 有道词典
-  > There is no real ending, it's just the place where you stop the story.
-  > 没有真正的结局，这只是你停止讲述故事的地方。
+  > Criticism is prejudice made plausible.
+  > 批评是让偏见变得看似合理的东西。
 
 ```
