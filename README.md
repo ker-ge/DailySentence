@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-11-30已更新 
+2026-12-01已更新 
 ```
 * 金山词霸
-  > The last leaves fall, making room for the coming snow.
-  > 最后的叶子落尽，为将至的雪腾出地方。
+  > December begins, and the year softens into white.
+  > 十二月开始，一年渐渐变白变软。
 
 * 扇贝单词
-  > Put your heart, mind, intellect and soul even to your smallest acts. This is the secret of success.
-  > 把你的全身心，灵魂都投入到你所做的最微小的事上。那是成功的秘诀。
+  > People rarely succeed unless they have fun in what they are doing.
+  > 若不能在所做之事中寻到快乐，人便难以成功。
 
 * 有道词典
-  > When I discover who I am, I'll be free.
-  > 当我发现我自己是谁时，我就会自由。
+  > The most terrible poverty is loneliness, and the feeling of being unloved.
+  > 最可怕的贫穷是孤独，以及不被爱的感觉。
 
 ```
