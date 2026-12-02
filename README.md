@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-01已更新 
+2026-12-02已更新 
 ```
 * 金山词霸
-  > December begins, and the year softens into white.
-  > 十二月开始，一年渐渐变白变软。
+  > Cold mornings make warm hands a treasure.
+  > 清晨越冷，暖手越是珍贵。
 
 * 扇贝单词
-  > People rarely succeed unless they have fun in what they are doing.
-  > 若不能在所做之事中寻到快乐，人便难以成功。
+  > Life shrinks or expands in proportion to one's courage.
+  > 生活的充实与贫乏取决于一个人的勇气。
 
 * 有道词典
-  > The most terrible poverty is loneliness, and the feeling of being unloved.
-  > 最可怕的贫穷是孤独，以及不被爱的感觉。
+  > Two roads diverged in a wood, and I took the one less traveled by.
+  > 林中有两条岔路，我选择了那条较少人走的。
 
 ```
