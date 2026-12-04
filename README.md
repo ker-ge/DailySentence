@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-03已更新 
+2026-12-04已更新 
 ```
 * 金山词霸
-  > A long coat carries more courage than it looks.
-  > 一件长大衣，藏着比看起来更多的勇气。
+  > The shortest days still hold the longest stars.
+  > 白昼最短的日子，星子却亮得最久。
 
 * 扇贝单词
-  > And so rock bottom became the solid foundation on which I rebuilt my life.
-  > 人生的低谷成为了我重建生活的坚实基础。
+  > Personality is to a man what perfume is to a flower.
+  > 个性之于人正如芳香之于花。
 
 * 有道词典
-  > If you're going through hell, keep going.
-  > 如果你正在经历地狱，那就继续前行。
+  > Realize deeply that the present moment is all you ever have.
+  > 深刻地认识到，当下这一刻是你所拥有的全部。
 
 ```
