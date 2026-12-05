@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-04已更新 
+2026-12-05已更新 
 ```
 * 金山词霸
-  > The shortest days still hold the longest stars.
-  > 白昼最短的日子，星子却亮得最久。
+  > I am not afraid of storms, for I am learning how to sail my ship.
+  > 我不怕风暴，因为我正在学习驾驭我的船。
 
 * 扇贝单词
-  > Personality is to a man what perfume is to a flower.
-  > 个性之于人正如芳香之于花。
+  > Hold fast to dreams, for if dreams die life is a broken-winged bird that cannot fly.
+  > 紧握梦想吧！因为一旦梦想死亡，生活就会沦为一只折翼的鸟儿，无法飞翔。
 
 * 有道词典
-  > Realize deeply that the present moment is all you ever have.
-  > 深刻地认识到，当下这一刻是你所拥有的全部。
+  > The universe is made of stories, not of atoms.
+  > 宇宙不是由原子构成，而是由故事组成。
 
 ```
