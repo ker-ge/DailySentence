@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-05已更新 
+2026-12-06已更新 
 ```
 * 金山词霸
-  > I am not afraid of storms, for I am learning how to sail my ship.
-  > 我不怕风暴，因为我正在学习驾驭我的船。
+  > Winter nights are just days wearing softer light.
+  > 冬夜，不过是换上柔光的白天。
 
 * 扇贝单词
-  > Hold fast to dreams, for if dreams die life is a broken-winged bird that cannot fly.
-  > 紧握梦想吧！因为一旦梦想死亡，生活就会沦为一只折翼的鸟儿，无法飞翔。
+  > The only real security that a man can have in this world is a reserve of knowledge, experience and ability.
+  > 在这个世界上，唯一能够给人带来真正安全的，是知识、经验和能力的储备。
 
 * 有道词典
-  > The universe is made of stories, not of atoms.
-  > 宇宙不是由原子构成，而是由故事组成。
+  > Love is space and time measured by the heart.
+  > 爱是用心来衡量的时空。
 
 ```
