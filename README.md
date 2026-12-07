@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-06已更新 
+2026-12-07已更新 
 ```
 * 金山词霸
-  > Winter nights are just days wearing softer light.
-  > 冬夜，不过是换上柔光的白天。
+  > Heavy snow arrives, and the world turns one page whiter.
+  > 大雪到来，世界翻过更白的一页。
 
 * 扇贝单词
-  > The only real security that a man can have in this world is a reserve of knowledge, experience and ability.
-  > 在这个世界上，唯一能够给人带来真正安全的，是知识、经验和能力的储备。
+  > Remember to keep the mind calm in difficult moments.
+  > 遇到困难时，记得保持冷静。
 
 * 有道词典
-  > Love is space and time measured by the heart.
-  > 爱是用心来衡量的时空。
+  > In winter we lead a more inward life.
+  > 到了冬天，我们的日子过得更向内一些。
 
 ```
