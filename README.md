@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-07已更新 
+2026-12-08已更新 
 ```
 * 金山词霸
-  > Heavy snow arrives, and the world turns one page whiter.
-  > 大雪到来，世界翻过更白的一页。
+  > Your breath in the cold proves you are trying.
+  > 寒风里的白气，是你努力过的证明。
 
 * 扇贝单词
-  > Remember to keep the mind calm in difficult moments.
-  > 遇到困难时，记得保持冷静。
+  > You miss 100% of the shots you don't take.
+  > 你不去射门的话，就百分之百进不了球。
 
 * 有道词典
-  > In winter we lead a more inward life.
-  > 到了冬天，我们的日子过得更向内一些。
+  > Stay afraid, but do it anyway.
+  > 恐惧依旧，但依然去做。
 
 ```
