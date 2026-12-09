@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-08已更新 
+2026-12-09已更新 
 ```
 * 金山词霸
-  > Your breath in the cold proves you are trying.
-  > 寒风里的白气，是你努力过的证明。
+  > A simple bowl of dumplings can beat any feast.
+  > 一碗简单的饺子，胜过任何盛宴。
 
 * 扇贝单词
-  > You miss 100% of the shots you don't take.
-  > 你不去射门的话，就百分之百进不了球。
+  > Time is a slippery thing: lose hold of it once, and its string might sail out of your hands forever.
+  > 时光狡黠，稍一松手，它便永远地从你指缝中流逝了。
 
 * 有道词典
-  > Stay afraid, but do it anyway.
-  > 恐惧依旧，但依然去做。
+  > If I loved you less, I might be able to talk about it more.
+  > 要是我没那么爱你，或许反倒能多说几句。
 
 ```
