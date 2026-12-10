@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-09已更新 
+2026-12-10已更新 
 ```
 * 金山词霸
-  > A simple bowl of dumplings can beat any feast.
-  > 一碗简单的饺子，胜过任何盛宴。
+  > It is only with the heart that one can see rightly.
+  > 只有用心，才能看得清楚。
 
 * 扇贝单词
-  > Time is a slippery thing: lose hold of it once, and its string might sail out of your hands forever.
-  > 时光狡黠，稍一松手，它便永远地从你指缝中流逝了。
+  > What is right is not always popular, and what is popular is not always right.
+  > 对的事不见得都受欢迎，受欢迎的事不见得都是对的。
 
 * 有道词典
-  > If I loved you less, I might be able to talk about it more.
-  > 要是我没那么爱你，或许反倒能多说几句。
+  > It was the whiteness of the whale that above all things appalled me.
+  > 那头鲸最让我不寒而栗的，偏偏就是它的白。
 
 ```
