@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-10已更新 
+2026-12-11已更新 
 ```
 * 金山词霸
-  > It is only with the heart that one can see rightly.
-  > 只有用心，才能看得清楚。
+  > Even if ordinary and clumsy, not giving up is itself a shining point.
+  > 即使平凡笨拙，不放弃本身就是闪光点。
 
 * 扇贝单词
-  > What is right is not always popular, and what is popular is not always right.
-  > 对的事不见得都受欢迎，受欢迎的事不见得都是对的。
+  > Your past is not your potential. In any hour you can choose to liberate the future.
+  > 你的潜力不在于过去，你随时都可以去解放未来。
 
 * 有道词典
-  > It was the whiteness of the whale that above all things appalled me.
-  > 那头鲸最让我不寒而栗的，偏偏就是它的白。
+  > The beginning is always today.
+  > 一切的开始永远是今天。
 
 ```
