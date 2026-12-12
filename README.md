@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-11已更新 
+2026-12-12已更新 
 ```
 * 金山词霸
-  > Even if ordinary and clumsy, not giving up is itself a shining point.
-  > 即使平凡笨拙，不放弃本身就是闪光点。
+  > Every road offers its own unique scenery, and every person is a singular existence.
+  > 每一条路都是独特的风景，每一个人都是唯一的存在。
 
 * 扇贝单词
-  > Your past is not your potential. In any hour you can choose to liberate the future.
-  > 你的潜力不在于过去，你随时都可以去解放未来。
+  > The trouble with talking too fast is you may say something you haven't thought of yet.
+  > 说话太快的问题是，你说出口的可能是你还没考虑过的。
 
 * 有道词典
-  > The beginning is always today.
-  > 一切的开始永远是今天。
+  > Soon a gentle light stole over the heavens and gave me a sensation of pleasure.
+  > 不久，一抹柔光悄悄漫过天空，我心里涌起一阵欢喜。
 
 ```
