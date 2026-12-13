@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-12已更新 
+2026-12-13已更新 
 ```
 * 金山词霸
-  > Every road offers its own unique scenery, and every person is a singular existence.
-  > 每一条路都是独特的风景，每一个人都是唯一的存在。
+  > Streetlights come on early, like patient friends.
+  > 路灯亮得早了，像耐心的朋友。
 
 * 扇贝单词
-  > The trouble with talking too fast is you may say something you haven't thought of yet.
-  > 说话太快的问题是，你说出口的可能是你还没考虑过的。
+  > The charm of sunset makes me want to scurry home.
+  > 日落的魅力，让我想快步赶回家。
 
 * 有道词典
-  > Soon a gentle light stole over the heavens and gave me a sensation of pleasure.
-  > 不久，一抹柔光悄悄漫过天空，我心里涌起一阵欢喜。
+  > There is no flag large enough to cover the shame of killing innocent people.
+  > 再大的旗帜也无法掩盖杀害无辜者的耻辱。
 
 ```
