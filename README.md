@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-13已更新 
+2026-12-14已更新 
 ```
 * 金山词霸
-  > Streetlights come on early, like patient friends.
-  > 路灯亮得早了，像耐心的朋友。
+  > Ice on the river is just water practicing patience.
+  > 河面的冰，是水在练习耐心。
 
 * 扇贝单词
-  > The charm of sunset makes me want to scurry home.
-  > 日落的魅力，让我想快步赶回家。
+  > Even the darkest night will end and the sun will rise.
+  > 即便是漫漫长夜，太阳也终将升起。
 
 * 有道词典
-  > There is no flag large enough to cover the shame of killing innocent people.
-  > 再大的旗帜也无法掩盖杀害无辜者的耻辱。
+  > We are our choices.
+  > 我们就是自己做出的选择。
 
 ```
