@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-14已更新 
+2026-12-15已更新 
 ```
 * 金山词霸
-  > Ice on the river is just water practicing patience.
-  > 河面的冰，是水在练习耐心。
+  > It is not in the stars to hold our destiny but in ourselves.
+  > 掌握我们命运的不是星辰，而是我们自己。
 
 * 扇贝单词
-  > Even the darkest night will end and the sun will rise.
-  > 即便是漫漫长夜，太阳也终将升起。
+  > Refrain from excess.
+  > 凡事不要过度。
 
 * 有道词典
-  > We are our choices.
-  > 我们就是自己做出的选择。
+  > If there is no struggle there is no progress.
+  > 没有抗争，就没有进步。
 
 ```
