@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-15已更新 
+2026-12-16已更新 
 ```
 * 金山词霸
-  > It is not in the stars to hold our destiny but in ourselves.
-  > 掌握我们命运的不是星辰，而是我们自己。
+  > Winter light turns an ordinary walk into gold.
+  > 冬日的光，把平常的散步镀成金色。
 
 * 扇贝单词
-  > Refrain from excess.
-  > 凡事不要过度。
+  > Never assume that you're stuck with the way things are. Life changes, and so can you.
+  > 永远别认为你无法摆脱现状，人生会改变，你也会。
 
 * 有道词典
-  > If there is no struggle there is no progress.
-  > 没有抗争，就没有进步。
+  > Maybe this time, I'm hoping if you play this back, it's in celebration.
+  > 也许这一次，我希望你们回看这段记录时，是在庆祝。
 
 ```
