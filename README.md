@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-16已更新 
+2026-12-17已更新 
 ```
 * 金山词霸
-  > Winter light turns an ordinary walk into gold.
-  > 冬日的光，把平常的散步镀成金色。
+  > The warmest hats are the ones knitted by hand.
+  > 最暖的帽子，是亲手织的那顶。
 
 * 扇贝单词
-  > Never assume that you're stuck with the way things are. Life changes, and so can you.
-  > 永远别认为你无法摆脱现状，人生会改变，你也会。
+  > If you really want to do something, you'll find a way. If you don't, you'll find an excuse.
+  > 只要想做，就能找到办法；如果不想，找到的便只是借口。
 
 * 有道词典
-  > Maybe this time, I'm hoping if you play this back, it's in celebration.
-  > 也许这一次，我希望你们回看这段记录时，是在庆祝。
+  > I never found the companion that was so companionable as solitude.
+  > 我从未遇到过比独处更相宜的伴侣。
 
 ```
