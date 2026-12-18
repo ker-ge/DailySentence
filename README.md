@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-17已更新 
+2026-12-18已更新 
 ```
 * 金山词霸
-  > The warmest hats are the ones knitted by hand.
-  > 最暖的帽子，是亲手织的那顶。
+  > Cold hands, warm tea, and a plan for tomorrow.
+  > 手是凉的，茶是热的，明天有着落。
 
 * 扇贝单词
-  > If you really want to do something, you'll find a way. If you don't, you'll find an excuse.
-  > 只要想做，就能找到办法；如果不想，找到的便只是借口。
+  > Men are disturbed not by things, but by the view which they take of them.
+  > 扰人的，不是事情本身，而是如何看待事情。
 
 * 有道词典
-  > I never found the companion that was so companionable as solitude.
-  > 我从未遇到过比独处更相宜的伴侣。
+  > Life is infinitely stranger than anything which the mind of man could invent.
+  > 生活的离奇，远不是人的头脑所能想象出来的。
 
 ```
