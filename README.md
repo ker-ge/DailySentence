@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-18已更新 
+2026-12-19已更新 
 ```
 * 金山词霸
-  > Cold hands, warm tea, and a plan for tomorrow.
-  > 手是凉的，茶是热的，明天有着落。
+  > Even frozen rivers remember which way to run.
+  > 封冻的河，也记得自己奔流的方向。
 
 * 扇贝单词
-  > Men are disturbed not by things, but by the view which they take of them.
-  > 扰人的，不是事情本身，而是如何看待事情。
+  > Human beings can alter their lives by altering their attitude of mind.
+  > 人若改变心态，便能改变生活。
 
 * 有道词典
-  > Life is infinitely stranger than anything which the mind of man could invent.
-  > 生活的离奇，远不是人的头脑所能想象出来的。
+  > The good life is one inspired by love and guided by knowledge.
+  > 美好的人生，是由爱所激励、由知识所引导的。
 
 ```
