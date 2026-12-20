@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-19已更新 
+2026-12-20已更新 
 ```
 * 金山词霸
-  > Even frozen rivers remember which way to run.
-  > 封冻的河，也记得自己奔流的方向。
+  > Count the streetlights, and feel less alone.
+  > 数一数路灯，就没那么孤单。
 
 * 扇贝单词
-  > Human beings can alter their lives by altering their attitude of mind.
-  > 人若改变心态，便能改变生活。
+  > Kindness is the language which the deaf can hear and the blind can see.
+  > 善良是一种语言，失聪者能听到，目盲者能看到。
 
 * 有道词典
-  > The good life is one inspired by love and guided by knowledge.
-  > 美好的人生，是由爱所激励、由知识所引导的。
+  > If I have seen further it is by standing on the shoulders of Giants.
+  > 如果我看得更远，那是因为我站在巨人的肩膀上。
 
 ```
