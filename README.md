@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-20已更新 
+2026-12-21已更新 
 ```
 * 金山词霸
-  > Count the streetlights, and feel less alone.
-  > 数一数路灯，就没那么孤单。
+  > The longest night of the year is already turning.
+  > 一年中最长的夜，已经开始转向白天。
 
 * 扇贝单词
-  > Kindness is the language which the deaf can hear and the blind can see.
-  > 善良是一种语言，失聪者能听到，目盲者能看到。
+  > Don't find a fault. Find a remedy.
+  > 别纠缠于谁对谁错，重要的是找到解决办法。
 
 * 有道词典
-  > If I have seen further it is by standing on the shoulders of Giants.
-  > 如果我看得更远，那是因为我站在巨人的肩膀上。
+  > The scariest moment is always just before you start.
+  > 最可怕的时刻永远是开始之前。
 
 ```
