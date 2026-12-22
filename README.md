@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-21已更新 
+2026-12-22已更新 
 ```
 * 金山词霸
-  > The longest night of the year is already turning.
-  > 一年中最长的夜，已经开始转向白天。
+  > Winter solstice: the longest night rolls out the returning light.
+  > 冬至：最长的夜，铺好了光的归途。
 
 * 扇贝单词
-  > Don't find a fault. Find a remedy.
-  > 别纠缠于谁对谁错，重要的是找到解决办法。
+  > Whoever is careless with the truth in small matters cannot be trusted with important matters.
+  > 凡在小事上对真理持轻率态度的人，在大事上就不能被委以信任。
 
 * 有道词典
-  > The scariest moment is always just before you start.
-  > 最可怕的时刻永远是开始之前。
+  > In this month, the day reaches its shortest length.
+  > 是月也，日短至。
 
 ```
