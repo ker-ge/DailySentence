@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-22已更新 
+2026-12-23已更新 
 ```
 * 金山词霸
-  > Winter solstice: the longest night rolls out the returning light.
-  > 冬至：最长的夜，铺好了光的归途。
+  > Dumplings in the pot, and the year feels held.
+  > 锅里的饺子翻滚，一年被稳稳接住。
 
 * 扇贝单词
-  > Whoever is careless with the truth in small matters cannot be trusted with important matters.
-  > 凡在小事上对真理持轻率态度的人，在大事上就不能被委以信任。
+  > Until you make peace with who you are, you'll never be content with what you have.
+  > 只有与真实的自己和平相处，才能对自己所拥有的感到满足。
 
 * 有道词典
-  > In this month, the day reaches its shortest length.
-  > 是月也，日短至。
+  > The clearest way into the Universe is through a forest wilderness.
+  > 通往宇宙最清晰的路径，是穿过一片荒野丛林。
 
 ```
