@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-23已更新 
+2026-12-24已更新 
 ```
 * 金山词霸
-  > Dumplings in the pot, and the year feels held.
-  > 锅里的饺子翻滚，一年被稳稳接住。
+  > We read to know we are not alone.
+  > 我们阅读，是为了知道自己并不孤独。
 
 * 扇贝单词
-  > Until you make peace with who you are, you'll never be content with what you have.
-  > 只有与真实的自己和平相处，才能对自己所拥有的感到满足。
+  > The greatest test of courage is to bear defeat without losing heart.
+  > 接受失败而不气馁是对勇气最大的考验。
 
 * 有道词典
-  > The clearest way into the Universe is through a forest wilderness.
-  > 通往宇宙最清晰的路径，是穿过一片荒野丛林。
+  > A lion doesn't concern itself with the opinions of sheep.
+  > 雄狮从不在意绵羊的看法。
 
 ```
