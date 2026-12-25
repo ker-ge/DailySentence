@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-24已更新 
+2026-12-25已更新 
 ```
 * 金山词霸
-  > We read to know we are not alone.
-  > 我们阅读，是为了知道自己并不孤独。
+  > May you gather the courage to greet the new sun.
+  > 愿你攒足勇气，迎接新的太阳。
 
 * 扇贝单词
-  > The greatest test of courage is to bear defeat without losing heart.
-  > 接受失败而不气馁是对勇气最大的考验。
+  > You're only here for a short visit. Don't hurry; don't worry. And be sure to smell the flowers along the way.
+  > 你只是到这作短暂停留而已，不要匆忙，不要忧愁，务必要去感受下沿途的花香。
 
 * 有道词典
-  > A lion doesn't concern itself with the opinions of sheep.
-  > 雄狮从不在意绵羊的看法。
+  > May the quiet magic of Christmas warm your winter nights.
+  > 愿圣诞节静谧的奇迹，温暖你的每一个冬夜。
 
 ```
