@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-25已更新 
+2026-12-26已更新 
 ```
 * 金山词霸
-  > May you gather the courage to greet the new sun.
-  > 愿你攒足勇气，迎接新的太阳。
+  > The colder it gets, the more you appreciate the weight of warmth.
+  > 越是寒冷，越能体会温暖的重量。
 
 * 扇贝单词
-  > You're only here for a short visit. Don't hurry; don't worry. And be sure to smell the flowers along the way.
-  > 你只是到这作短暂停留而已，不要匆忙，不要忧愁，务必要去感受下沿途的花香。
+  > Faith doesn't mean you never doubt. It only means you never act upon your doubts.
+  > 拥有信念并不代表毫无疑虑，它只意味着你从不带着疑虑行事。
 
 * 有道词典
-  > May the quiet magic of Christmas warm your winter nights.
-  > 愿圣诞节静谧的奇迹，温暖你的每一个冬夜。
+  > Our laughter is always the laughter of a group.
+  > 我们的笑声，从来都属于一个群体。
 
 ```
