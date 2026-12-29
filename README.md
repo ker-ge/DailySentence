@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-28已更新 
+2026-12-29已更新 
 ```
 * 金山词霸
-  > The year is packing its bags, slowly and kindly.
-  > 一年正在收拾行囊，缓慢而温柔。
+  > Old calendars are stories waiting to be told again.
+  > 旧日历，是等着被再讲一遍的故事。
 
 * 扇贝单词
-  > Travel and change of place impart new vigor to the mind.
-  > 去新的地方旅行，能让思维焕发新的活力。
+  > The real test of good manners is to be able to put up with bad manners pleasantly.
+  > 对礼貌真正的考验在于能否愉快地忍受粗鲁。
 
 * 有道词典
-  > May it be a light to you in dark places, when all other lights go out.
-  > 当所有灯火熄灭时，愿它成为你在黑暗中照亮前路的灯。
+  > Let your life be a counter friction to stop the machine.
+  > 让你的生命成为一股阻力，叫那台机器停下来。
 
 ```
