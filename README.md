@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-29已更新 
+2026-12-30已更新 
 ```
 * 金山词霸
-  > Old calendars are stories waiting to be told again.
-  > 旧日历，是等着被再讲一遍的故事。
+  > Tomorrow is a blank page with better weather.
+  > 明天是一张空白页，天气会更好。
 
 * 扇贝单词
-  > The real test of good manners is to be able to put up with bad manners pleasantly.
-  > 对礼貌真正的考验在于能否愉快地忍受粗鲁。
+  > Knowing is not enough; we must apply. Willing is not enough; we must do.
+  > 获得知识并不够，还要去应用；立下志向也不够，还要去行动。
 
 * 有道词典
-  > Let your life be a counter friction to stop the machine.
-  > 让你的生命成为一股阻力，叫那台机器停下来。
+  > Man is a being in search of meaning.
+  > 人是一种不断追寻意义的存在。
 
 ```
