@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-30已更新 
+2026-12-31已更新 
 ```
 * 金山词霸
-  > Tomorrow is a blank page with better weather.
-  > 明天是一张空白页，天气会更好。
+  > Whatever happens tomorrow, we have had today.
+  > 无论明天如何，我们已经拥有了今天。
 
 * 扇贝单词
-  > Knowing is not enough; we must apply. Willing is not enough; we must do.
-  > 获得知识并不够，还要去应用；立下志向也不够，还要去行动。
+  > In every walk with nature, one receives far more than he seeks.
+  > 每一次与自然同行，都会有意外的收获。
 
 * 有道词典
-  > Man is a being in search of meaning.
-  > 人是一种不断追寻意义的存在。
+  > I will live in the Past, the Present, and the Future.
+  > 我将活在过去、现在，以及未来之中。
 
 ```
