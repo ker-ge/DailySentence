@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2026-12-31已更新 
+2027-01-01已更新 
 ```
 * 金山词霸
-  > Whatever happens tomorrow, we have had today.
-  > 无论明天如何，我们已经拥有了今天。
+  > Cheers! The new year just unlocked.
+  > 干杯！新的一年刚刚解锁。
 
 * 扇贝单词
-  > In every walk with nature, one receives far more than he seeks.
-  > 每一次与自然同行，都会有意外的收获。
+  > If everything was perfect, you would never learn and you would never grow.
+  > 如果一切皆完美，你就永远不会学到东西，永远不会成长。
 
 * 有道词典
-  > I will live in the Past, the Present, and the Future.
-  > 我将活在过去、现在，以及未来之中。
+  > Let the first morning of the year begin without a rush.
+  > 新年的第一个早晨，不妨从从容容地开始。
 
 ```
