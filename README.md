@@ -19,18 +19,18 @@
 [扇贝单词每日一句中英文](./data/shanbay/)
 
 ## 更新记录
-2027-01-01已更新 
+2027-01-02已更新 
 ```
 * 金山词霸
-  > Cheers! The new year just unlocked.
-  > 干杯！新的一年刚刚解锁。
+  > January light is thin, but it is honest.
+  > 一月的光很薄，却很诚实。
 
 * 扇贝单词
-  > If everything was perfect, you would never learn and you would never grow.
-  > 如果一切皆完美，你就永远不会学到东西，永远不会成长。
+  > A child is not a vase to be filled, but a fire to be lit.
+  > 孩子不是要装满的瓶子，而是等着点着的火焰。
 
 * 有道词典
-  > Let the first morning of the year begin without a rush.
-  > 新年的第一个早晨，不妨从从容容地开始。
+  > Yesterday, all my troubles seemed so far away.
+  > 昨天，一切烦恼仿佛远在天边。
 
 ```
